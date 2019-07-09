@@ -1,0 +1,1 @@
+This page explains what is inside or outside the project scope.
