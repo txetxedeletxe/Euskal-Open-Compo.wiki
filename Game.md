@@ -1,1 +1,1 @@
-This page explains in detail the features (functional requirements) and quality standards (non-functional requirements) that the product of the project (i.e. the game) should have.
+This page explains in detail the features (functional requirements) and quality standards (non-functional requirements) that the product of the project (i.e. the game) should have. For the time being there is no name for the game so we just call it "Game", but the naming of the product is within the scope of the project.
