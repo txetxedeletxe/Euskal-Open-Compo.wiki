@@ -1,0 +1,1 @@
+This page explains the methodology that the team will try to follow in order to complete the project.
