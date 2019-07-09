@@ -5,4 +5,4 @@ This is the home page of the Euskal-Open-Compo wiki, in this page we layout the 
 * [Project Scope](https://github.com/sophyelord/Euskal-Open-Compo/wiki/Project-Scope)
 * [Project Vision](https://github.com/sophyelord/Euskal-Open-Compo/wiki/Project-Vision)
 # Products
-[Game](https://github.com/sophyelord/Euskal-Open-Compo/wiki/Game)
+* [Game](https://github.com/sophyelord/Euskal-Open-Compo/wiki/Game)
