@@ -7,4 +7,4 @@ This is the home page of the Euskal-Open-Compo wiki, in this page we layout the 
 # Products
 * [Game](https://github.com/sophyelord/Euskal-Open-Compo/wiki/Game)
 # Project Meta
-* [Methodology]
+* [Methodology](https://github.com/sophyelord/Euskal-Open-Compo/wiki/Methodology)
