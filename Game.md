@@ -1,0 +1,1 @@
+This page explains in detail the features (functional requirements) and quality standards (non-functional requirements) that the product of the project (i.e. the game) should have.
